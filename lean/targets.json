@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-194631-4B75-WeaklyOctahedralConeWithoutCommonOctant",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6034218d28ad96a5d761be27b878ed2965e9389637ced6c96926761aae40eb73",
+      "source": {
+        "revision": "ec6425da1a46aeb76ea23b999250743095632056",
+        "path": "README.md",
+        "sha256": "9d71edb6e81e6f34b04554349a775b14b78e67ccaced28e22163b4521c09661b",
+        "authors": [
+          "Jonathan A. Noel"
+        ],
+        "locator": "Open Problem Garden, node 56328, Discussion, example after the Lemma",
+        "prior_credit": "Jonathan A. Noel presents the example in Open Problem Garden. In the corresponding MathOverflow note he describes it as a proposed example."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every nonzero $x\\in\\mathbb R^3$, let $S_x$ be the set of lines through the origin having some nonzero spanning vector at angle strictly less than $\\pi/4$ to $x$. Then $S_x$ is weakly octahedral and is not octahedral.",
+          "title": "A weakly octahedral cone of lines with no common octant",
+          "value": "This example tests what the three-line condition can force for a single part in the absence of a partition."
+        },
+        "zh": {
+          "statement": "对每个非零向量 $x\\in\\mathbb R^3$，令 $S_x$ 为所有满足下述条件的过原点直线组成的集合。该直线存在一个与 $x$ 的夹角严格小于 $\\pi/4$ 的非零代表向量。则 $S_x$ 具有弱八面体性质，但不具有八面体性质。",
+          "title": "具有弱八面体性质却不能共用一个卦限的直线集",
+          "value": "这个例子说明，离开覆盖整个射影平面的分割条件，单个集合的三线条件能推出的结论有限。"
+        }
+      }
+    }
+  }
 }

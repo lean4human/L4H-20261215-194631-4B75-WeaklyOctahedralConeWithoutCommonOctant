@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "轴向反转使内积变号，平方后得到同一集合。",
+      "clause": "axis",
+      "conclusion": "在同一非零轴上要求局部成立并且整体失败。",
+      "definitions": "用非零向量给出有定义的夹角，实际只取决于轴线。",
+      "dependencies": "三维欧氏范数为零等价于向量为零，排除角度退化。",
+      "hypotheses": "显式排除零轴，保证其长度严格为正，可用于归一化。",
+      "nonvacuity": "第一标准单位向量可作为轴，轴线自身属于该集合。",
+      "quantifiers": "给定任意实三维向量，正交归一化不限制轴向选择。",
+      "scope_and_credit": "原题要求夹角有意义，补出非零条件符合原有语义。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "垂直轴的直线内积为零，严格不等式不可能成立。",
+      "clause": "lines",
+      "conclusion": "集合精确包含至少有一种方向处于开球帽的每条直线。",
+      "definitions": "代表由非零张成向量给出，允许沿相反方向取向。",
+      "dependencies": "乘以非零实数将不等式两边同乘正平方，故不依赖代表。",
+      "hypotheses": "同线的任何另一个代表都是非零实数倍，关系保持。",
+      "nonvacuity": "轴附近连续扰动产生任意多不同直线，三元条件不空泛。",
+      "quantifiers": "给定轴后考察实射影平面中所有满足条件的直线。",
+      "scope_and_credit": "这里取整个锥内直线集合，没有仅取某个有限样本。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "恰好四十五度时两边相等，应排除，反向也不能加入。",
+      "clause": "angle",
+      "conclusion": "两倍内积平方严格超过范数平方之积，与开帽一致。",
+      "definitions": "绝对余弦大于二分之根号二，平方后等价于给出的判据。",
+      "dependencies": "由余弦公式及锐角区间上的严格递减性还原角度。",
+      "hypotheses": "两向量均非零，清除长度乘积的平方不改变严格方向。",
+      "nonvacuity": "取与轴相同的代表时内积平方正好是范数平方乘积。",
+      "quantifiers": "每条直线允许任选一种定向，使与轴夹角小于四十五度。",
+      "scope_and_credit": "只测试存在一个代表方向，未把原题加严到同时要求相反两向。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "即便轴恰好等于某条线，也能与另外两条组成三元组。",
+      "clause": "weak",
+      "conclusion": "任意两定向代表夹角小于直角，三内积判据给出局部性质。",
+      "definitions": "弱性质使用三元子集的共同闭卦限表示，零坐标允许。",
+      "dependencies": "角距三角不等式给出正内积，三元判据与目标的定义相合。",
+      "hypotheses": "所有成员均可向轴定向，与轴夹角严格小于四十五度。",
+      "nonvacuity": "沿轴向两个垂直方向分别小幅偏移，连同轴得到三个成员。",
+      "quantifiers": "遍历锥内每个含三条不同直线的子集，基可以逐组变化。",
+      "scope_and_credit": "原题讨论单集的局部性质，不假设已经存在四个分块。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "被选坐标原来为零时去掉后仍是轴本身，扰动同样可用。",
+      "clause": "global",
+      "conclusion": "某坐标平方至多三分之一，去掉该坐标再单位化仍在开帽内，向该负向稍移即矛盾。",
+      "definitions": "全局性质的否定位于整个存在量词之外，仍允许每条线翻转。",
+      "dependencies": "用坐标平方和为一及内积连续性保证负向小扰动留在帽内。",
+      "hypotheses": "若存在公共基，将单位轴定为非负，帽内向量与它内积为正也只能非负。",
+      "nonvacuity": "投影与轴的内积至少为三分之二的平方根，严格超过开帽阈值。",
+      "quantifiers": "不存在一组正交归一基同时对整个锥集合满足同号要求。",
+      "scope_and_credit": "原文给出局部成立但整体失败的例子，两个断言都在同一合取内。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "81e86de068623b06b29b488a75b06b381fb28dadb69b046b8c030fa7189d695d",
+  "repository": "lean4human/L4H-20261215-194631-4B75-WeaklyOctahedralConeWithoutCommonOctant",
+  "reviewer_operation": "site-review-jHN1tw4zRtCdkmDYTw8NvTeKfwKHON4ENJ5kZ04iDbM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "任意非零轴给出按无向直线定义的开锥。平方比较对应某一代表方向与轴夹角严格小于四十五度。三元组分别共用闭面与全体不能共用闭面同时约束同一锥，外加分割条件未被引入。",
+  "source_digest": "9d71edb6e81e6f34b04554349a775b14b78e67ccaced28e22163b4521c09661b",
+  "target_id": "proposition"
+}

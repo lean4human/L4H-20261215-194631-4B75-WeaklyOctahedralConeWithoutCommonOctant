@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "6034218d28ad96a5d761be27b878ed2965e9389637ced6c96926761aae40eb73",
-      "source": {
-        "revision": "ec6425da1a46aeb76ea23b999250743095632056",
-        "path": "README.md",
-        "sha256": "9d71edb6e81e6f34b04554349a775b14b78e67ccaced28e22163b4521c09661b",
-        "authors": [
-          "Jonathan A. Noel"
-        ],
-        "locator": "Open Problem Garden, node 56328, Discussion, example after the Lemma",
-        "prior_credit": "Jonathan A. Noel presents the example in Open Problem Garden. In the corresponding MathOverflow note he describes it as a proposed example."
-      },
       "reading": {
         "en": {
           "statement": "For every nonzero $x\\in\\mathbb R^3$, let $S_x$ be the set of lines through the origin having some nonzero spanning vector at angle strictly less than $\\pi/4$ to $x$. Then $S_x$ is weakly octahedral and is not octahedral.",
@@ -35,7 +23,43 @@
           "title": "具有弱八面体性质却不能共用一个卦限的直线集",
           "value": "这个例子说明，离开覆盖整个射影平面的分割条件，单个集合的三线条件能推出的结论有限。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The strict inequality excludes a line at exactly forty-five degrees. An axis of length zero has no direction. A representative pointing toward the opposite pole may be reversed.",
+        "correspondence": {
+          "conclusion": "Each triple has a basis, but no single basis serves all lines.",
+          "correspondence": "Squaring the absolute cosine test and clearing positive norms gives exactly the strict inequality in the set definition. Conversely that inequality lets one orient the representative so its angle is strictly below the threshold.",
+          "definitions": "An octant and its opposite give the closed faces by scaling to unit sum of absolute coordinates. A triple uses its own basis.",
+          "hypotheses": "A projective representative is nonzero. Choose its sign toward the axis, divide the dot product by both norms and compare with the cosine of forty-five degrees.",
+          "reviewer": "site-review-jHN1tw4zRtCdkmDYTw8NvTeKfwKHON4ENJ5kZ04iDbM",
+          "scope": "The source allows the axis to vary. Its use of an angle presupposes a nonzero vector.",
+          "source_statement": "The example asserts the local three-line property and denies the global face condition."
+        },
+        "dependencies": "Real inner products, projectivization, orthonormal bases and natural cardinality of sets.",
+        "domains": "Any nonzero axis and all unoriented lines in real Euclidean three-space. The source uses the ordinary angle between nonzero vectors.",
+        "evidence": {
+          "audit_sha256": "18b1d87057c829a649f1c0e1cbe8a67b7a3d50702c55878d628dea83197a62af",
+          "owner_pull_request": 1,
+          "proposal_sha256": "81e86de068623b06b29b488a75b06b381fb28dadb69b046b8c030fa7189d695d"
+        },
+        "nonvacuity": "The axis line belongs to the set. Every perpendicular line lies outside. Perturbing the axis gives infinitely many distinct lines in the set.",
+        "preparer": "site-publication-ec6425da1a46aeb76ea23b999250743095632056",
+        "reviewer": "site-review-jHN1tw4zRtCdkmDYTw8NvTeKfwKHON4ENJ5kZ04iDbM",
+        "source_sha256": "9d71edb6e81e6f34b04554349a775b14b78e67ccaced28e22163b4521c09661b",
+        "target_digest": "6034218d28ad96a5d761be27b878ed2965e9389637ced6c96926761aae40eb73"
+      },
+      "source": {
+        "authors": [
+          "Jonathan A. Noel"
+        ],
+        "locator": "Open Problem Garden, node 56328, Discussion, example after the Lemma",
+        "path": "README.md",
+        "prior_credit": "Jonathan A. Noel presents the example in Open Problem Garden. In the corresponding MathOverflow note he describes it as a proposed example.",
+        "revision": "ec6425da1a46aeb76ea23b999250743095632056",
+        "sha256": "9d71edb6e81e6f34b04554349a775b14b78e67ccaced28e22163b4521c09661b"
+      },
+      "state": "ready",
+      "target_digest": "6034218d28ad96a5d761be27b878ed2965e9389637ced6c96926761aae40eb73"
     }
   }
 }

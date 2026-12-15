@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Fix any vector $ x $",
+      "id": "axis",
+      "lean_fragment": "∀ x : EuclideanSpace ℝ (Fin 3), x ≠ 0 →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the set of all lines",
+      "id": "lines",
+      "lean_fragment": "Set (Projectivization ℝ (EuclideanSpace ℝ (Fin 3)))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "at an angle strictly less than $ \\frac{\\pi}{4} $",
+      "id": "angle",
+      "lean_fragment": "‖x‖ ^ 2 * ‖p.rep‖ ^ 2 < 2 * (inner ℝ x p.rep) ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a weakly octahedral set",
+      "id": "weak",
+      "lean_fragment": "weakOctant56328 (coneLines56328 x)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "not octahedral",
+      "id": "global",
+      "lean_fragment": "¬ sameOctant56328 (coneLines56328 x)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-ec6425da1a46aeb76ea23b999250743095632056",
+  "reading": {
+    "en": {
+      "contribution": "This example tests what the three-line condition can force for a single part in the absence of a partition.",
+      "credit": "Jonathan A. Noel presents the example in Open Problem Garden. In the corresponding MathOverflow note he describes it as a proposed example.",
+      "motivation": "The angular aperture controls pairwise dot products, while a common octant places three simultaneous restrictions on the axis.",
+      "statement": "For every nonzero $x\\in\\mathbb R^3$, let $S_x$ be the set of lines through the origin having some nonzero spanning vector at angle strictly less than $\\pi/4$ to $x$. Then $S_x$ is weakly octahedral and is not octahedral.",
+      "title": "A weakly octahedral cone of lines with no common octant"
+    },
+    "zh": {
+      "contribution": "这个例子说明，离开覆盖整个射影平面的分割条件，单个集合的三线条件能推出的结论有限。",
+      "credit": "Jonathan A. Noel 在 Open Problem Garden 中给出这个例子，在对应的 MathOverflow 帖子中将其表述为自己认为成立的例子。",
+      "motivation": "角度限制控制每对代表向量的内积，共用一个卦限还会对轴的三个坐标同时施加限制。",
+      "statement": "对每个非零向量 $x\\in\\mathbb R^3$，令 $S_x$ 为所有满足下述条件的过原点直线组成的集合。该直线存在一个与 $x$ 的夹角严格小于 $\\pi/4$ 的非零代表向量。则 $S_x$ 具有弱八面体性质，但不具有八面体性质。",
+      "title": "具有弱八面体性质却不能共用一个卦限的直线集"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-194631-4B75-WeaklyOctahedralConeWithoutCommonOctant",
+  "review_scope": {
+    "boundary_cases": "The strict inequality excludes a line at exactly forty-five degrees. An axis of length zero has no direction. A representative pointing toward the opposite pole may be reversed.",
+    "correspondence": {
+      "conclusion": "Each triple has a basis, but no single basis serves all lines.",
+      "correspondence": "Squaring the absolute cosine test and clearing positive norms gives exactly the strict inequality in the set definition. Conversely that inequality lets one orient the representative so its angle is strictly below the threshold.",
+      "definitions": "An octant and its opposite give the closed faces by scaling to unit sum of absolute coordinates. A triple uses its own basis.",
+      "hypotheses": "A projective representative is nonzero. Choose its sign toward the axis, divide the dot product by both norms and compare with the cosine of forty-five degrees.",
+      "reviewer": "site-review-jHN1tw4zRtCdkmDYTw8NvTeKfwKHON4ENJ5kZ04iDbM",
+      "scope": "The source allows the axis to vary. Its use of an angle presupposes a nonzero vector.",
+      "source_statement": "The example asserts the local three-line property and denies the global face condition."
+    },
+    "dependencies": "Real inner products, projectivization, orthonormal bases and natural cardinality of sets.",
+    "domains": "Any nonzero axis and all unoriented lines in real Euclidean three-space. The source uses the ordinary angle between nonzero vectors.",
+    "nonvacuity": "The axis line belongs to the set. Every perpendicular line lies outside. Perturbing the axis gives infinitely many distinct lines in the set.",
+    "preparer": "site-publication-ec6425da1a46aeb76ea23b999250743095632056",
+    "reviewer": "site-review-jHN1tw4zRtCdkmDYTw8NvTeKfwKHON4ENJ5kZ04iDbM",
+    "source_sha256": "9d71edb6e81e6f34b04554349a775b14b78e67ccaced28e22163b4521c09661b",
+    "target_digest": "6034218d28ad96a5d761be27b878ed2965e9389637ced6c96926761aae40eb73"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Jonathan A. Noel"
+    ],
+    "locator": "Open Problem Garden, node 56328, Discussion, example after the Lemma",
+    "path": "README.md",
+    "prior_credit": "Jonathan A. Noel presents the example in Open Problem Garden. In the corresponding MathOverflow note he describes it as a proposed example.",
+    "revision": "ec6425da1a46aeb76ea23b999250743095632056",
+    "sha256": "9d71edb6e81e6f34b04554349a775b14b78e67ccaced28e22163b4521c09661b"
+  },
+  "source_digest": "9d71edb6e81e6f34b04554349a775b14b78e67ccaced28e22163b4521c09661b",
+  "sources": {
+    "README.md": {
+      "sha256": "9d71edb6e81e6f34b04554349a775b14b78e67ccaced28e22163b4521c09661b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.InnerProductSpace.PiL2\nimport Mathlib.LinearAlgebra.Projectivization.Basic\nimport Mathlib.Data.Set.Card\n\ndef sameOctant56328 (S : Set (Projectivization ℝ (EuclideanSpace ℝ (Fin 3)))) : Prop :=\n  ∃ b : OrthonormalBasis (Fin 3) ℝ (EuclideanSpace ℝ (Fin 3)), ∀ p ∈ S,\n    (∀ i, 0 ≤ inner ℝ (b i) p.rep) ∨ (∀ i, inner ℝ (b i) p.rep ≤ 0)\n\ndef weakOctant56328 (S : Set (Projectivization ℝ (EuclideanSpace ℝ (Fin 3)))) : Prop :=\n  ∀ T ⊆ S, T.ncard = 3 → sameOctant56328 T\n\ndef coneLines56328 (x : EuclideanSpace ℝ (Fin 3)) :\n    Set (Projectivization ℝ (EuclideanSpace ℝ (Fin 3))) :=\n  {p | ‖x‖ ^ 2 * ‖p.rep‖ ^ 2 < 2 * (inner ℝ x p.rep) ^ 2}\n\ndef wishpool_target_prop : Prop :=\n  ∀ x : EuclideanSpace ℝ (Fin 3), x ≠ 0 →\n    weakOctant56328 (coneLines56328 x) ∧ ¬ sameOctant56328 (coneLines56328 x)\n",
+    "state": "preparing",
+    "target_digest": "6034218d28ad96a5d761be27b878ed2965e9389637ced6c96926761aae40eb73"
+  },
+  "target_id": "proposition"
+}
